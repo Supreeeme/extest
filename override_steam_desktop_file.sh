@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DIR="$(dirname $(readlink -f "$0"))"
-EXTEST=$DIR/target/i686-unknown-linux-gnu/release/libextest.so
+EXTEST=$DIR/target/release/libextest.so
 
 if ! [ -f $EXTEST ]; then
 	echo "Extest not built, building..."
